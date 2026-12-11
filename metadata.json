@@ -1,0 +1,6 @@
+{
+  "name": "STUDIO KAISEI — Anime Production & Film Atelier",
+  "description": "Official atelier landing page of Studio Kaisei (スタジオ回星). Hand-crafted key animation, cinematic compositing, feature films, and production archives from Tokyo, Japan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
